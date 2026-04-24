@@ -65,10 +65,10 @@ const EventCard: React.FC<Props> = ({ item, onPress }) => {
             </View>
 
             <View style={styles.actionIcons}>
-              <TouchableOpacity onPress={() => {}} style={styles.iconButton}>
+              <TouchableOpacity onPress={() => {}} >
                 <FontAwesomeIcon icon={faShareNodes} size={18} color="#666" />
               </TouchableOpacity>
-              <TouchableOpacity onPress={toggleFav} style={styles.iconButton}>
+              <TouchableOpacity onPress={toggleFav} >
                 <FontAwesomeIcon icon={faHeart} size={18} color={isFav ? '#4CAF50' : '#666'} />
               </TouchableOpacity>
             </View>

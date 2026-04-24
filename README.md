@@ -17,6 +17,8 @@ src/
 ├── screens/        # App screens (Login, Events, Favorites, Search, Profile)
 ├── store/          # Redux store, slices (favoritesSlice), and custom hooks
 └── App.tsx         # Root component with Navigation configuration
+
+Fallback handling has been implemented to avoid app crashes when images fail to load.
 ```
 
 ## Getting Started
@@ -30,7 +32,7 @@ src/
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/richa-thakkar/techerudite-task
    cd techerudite
    ```
 
